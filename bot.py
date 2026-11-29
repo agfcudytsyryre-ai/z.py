@@ -33,7 +33,7 @@ import telebot
 from telebot import types
 
 # ======================= الإعدادات ======================= #
-BOT_TOKEN = os.environ.get('BOT_TOKEN') or 'ضع_توكن_البوت_هنا'
+BOT_TOKEN = os.environ.get('BOT_TOKEN') or '9133211357:AAGPCKFo6louo3Vzm6bwovtxEKzUsammwz4'
 ADMIN_ID = 1920665874
 YOUR_USERNAME = '@u_8_y'
 ADMIN_CHANNEL = '@M_6FW'
